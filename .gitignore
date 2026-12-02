@@ -1,0 +1,25 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.sqlite3
+staticfiles/
+media/
+
+# Node / React
+node_modules/
+build/
+dist/
+npm-debug.log*
+
+# Secrets and local config (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+# Editors and OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
